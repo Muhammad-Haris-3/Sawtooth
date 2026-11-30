@@ -1,0 +1,8 @@
+dow,weekday,day_type,nurse_hours_per_resident,rn_hours_per_resident,aide_hours_per_resident
+1,Monday,Weekday,3.859,0.673,2.286
+2,Tuesday,Weekday,3.969,0.7,2.345
+3,Wednesday,Weekday,4.002,0.703,2.367
+4,Thursday,Weekday,3.964,0.693,2.348
+5,Friday,Weekday,3.856,0.664,2.292
+6,Saturday,Weekend,3.311,0.395,2.149
+7,Sunday,Weekend,3.253,0.39,2.105

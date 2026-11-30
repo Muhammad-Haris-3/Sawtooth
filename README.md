@@ -19,6 +19,15 @@ so this is a null result — not an underpowered shrug.
 
 **We published it anyway. That is the point of this repository.**
 
+
+## Power BI dashboard
+
+Staffing, star ratings and fines for 14,690 nursing homes, plus nurse hours by day of week from
+14.7M daily payroll rows, built from [`powerbi/prepare.py`](powerbi/prepare.py).
+Open [`powerbi/Sawtooth Dashboard.pbix`](powerbi/) in the free Power BI Desktop to explore it.
+
+![Sawtooth staffing overview](powerbi/sawtooth-dashboard.png)
+
 ---
 
 ## Act I — The assumption: averages lie

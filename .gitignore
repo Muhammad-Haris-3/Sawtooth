@@ -31,3 +31,6 @@ pd*.json
 # static export output
 web/out/
 live.html
+
+# Power BI scratch exports
+powerbi/*.pdf
